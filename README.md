@@ -1,25 +1,25 @@
 # Sierra Wireless EM919X Repair & Update Utility
 
-⚠️ **NOTICE:** This is a "USE AT YOUR OWN RISK" tutorial and utility. [cite: 2]
+⚠️ **NOTICE:** This is a "USE AT YOUR OWN RISK" tutorial and utility. The author and WirelessJoint.com are not responsible for any damage to your device or loss of data. Always ensure you have a backup of your data and understand the risks involved before proceeding.
 
 ## Overview
-[cite_start]This repository provides a toolkit for repairing the IMEI and updating the modem generic firmware on the Sierra Wireless EM9190/EM9191 using a Windows PC. [cite: 3] [cite_start]Note that anytime the IMEI is repaired, the firmware must also be updated in the order they are presented, or by selecting "ALL". [cite: 17]
+This repository provides a toolkit for repairing the IMEI and updating the modem generic firmware on the Sierra Wireless EM9190/EM9191 using a Windows PC. Note that anytime the IMEI is repaired, the firmware must also be updated in the order they are presented, or by selecting "ALL".
 
 ## Prerequisites
-* [cite_start]The EM9191 must be installed in a USB to M.2 adapter that supports the EM919X 5G modems. [cite: 4]
-* [cite_start]Ensure your M.2 adapter is compatible with the powering requirements of Sierra's 5G modems. [cite: 5]
-* [cite_start]The kit assumes that the current firmware on the EM919X is `SWIX55C_01.07.13.00 2020/12/16` or newer. [cite: 18] [cite_start]Old versions may require additional boot partition update files to operate correctly. [cite: 20]
+* The EM9191 must be installed in a USB to M.2 adapter that supports the EM919X 5G modems. 
+* Ensure your M.2 adapter is compatible with the powering requirements of Sierra's 5G modems. 
+* The kit assumes that the current firmware on the EM919X is `SWIX55C_01.07.13.00 2020/12/16` or newer. Old versions may require additional boot partition update files to operate correctly.
 
 ## Toolkit Contents
 
-**1. [cite_start]TOOLS Folder** [cite: 9]
-* `Sierra Wireless_SDX55_Drivers.exe`: Used for Windows to communicate with the modem. [cite: 10]
-* [cite_start]`Huawei Modem Terminal`: Used to locate the COM Port number for the WWAN Modem. [cite: 11]
-* [cite_start]`PuTTy Terminal`: Used to issue AT Commands to program the modem. [cite: 12]
+**1. TOOLS Folder** 
+* `Sierra Wireless_SDX55_Drivers.exe`: Used for Windows to communicate with the modem. 
+* `Huawei Modem Terminal`: Used to locate the COM Port number for the WWAN Modem. 
+* `PuTTy Terminal`: Used to issue AT Commands to program the modem. 
 
-**2. [cite_start]EM919X Folder** [cite: 13]
-* [cite_start]`EM919X_Repair_IMEI_and_Update_Firmware_v3.bat`: Used for information and automation. [cite: 14]
-* [cite_start]Various `.cwe` and `.nvu` firmware files: Used for the updating process. [cite: 15]
+**2. EM919X Folder**
+* `EM919X_Repair_IMEI_and_Update_Firmware_v3.bat`: Used for information and automation. 
+* Various `.cwe` and `.nvu` firmware files: Used for the updating process. 
 
 ## Credits
-[cite_start]This tutorial and utility are provided with complements of **WirelessJoint.com**. [cite: 29]
+This tutorial and utility are provided with complements of **WirelessJoint.com**. 
